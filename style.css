@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #FF0000, #000);
+  color: #fff;
+  padding: 15px;
+}
+
+header .logo {
+  margin-right: 10px;
+  font-size: 24px;
+}
+
+.banner {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #FF0000, #FFD700);
+  color: #fff;
+}
+
+.deskripsi {
+  padding: 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.produk {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+  justify-content: center;
+  gap: 20px;
+}
+
+.produk img {
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.info-produk {
+  max-width: 300px;
+}
+
+.info-produk h3 {
+  margin: 0;
+}
+
+.info-produk select, 
+.info-produk input, 
+.checkout input, 
+.checkout textarea, 
+.checkout select {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button, .wa-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #FF0000, #FFD700, #fff);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none;
+  text-align: center;
+}
+
+button:hover, .wa-btn:hover {
+  opacity: 0.9;
+}
+
+.checkout, .thankyou {
+  padding: 30px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .produk {
+    flex-direction: column;
+    align-items: center;
+  }
+}
